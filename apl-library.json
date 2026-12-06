@@ -1,0 +1,20 @@
+{
+  "name": "astatine",
+  "package": "astatine",
+  "version": "1.0.0",
+  "title": "مكتبة astatine — مكتبة astatine للغة APL للغة APL",
+  "description": "مكتبة astatine للغة APL. كلمات عربية للغة APL تلف حزمة astatine.",
+  "entry": "astatine_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "astatine"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "astatine"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-astatine"
+}
