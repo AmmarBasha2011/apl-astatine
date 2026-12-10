@@ -3,7 +3,7 @@
  "package": "astatine",
  "version": "1.0.0",
  "title": "مكتبة astatine للغة APL",
- "description": "مكتبة astatine للغة APL. كلمات عربية للغة APL تلف حزمة astatine.",
+ "description": "أدوات مساعدة على شجرة AST بأسماء عربية: أسماء السمات، وسطر التوثيق، والتعليقات العليا.",
  "entry": "astatine_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
